@@ -33,3 +33,4 @@ Epic 内で完結する決定は ADR にせず、その Epic の Design Doc の 
 | [0022](0022-unattended-run-done-after-one-unattended-pass.md) | 無人の実行は、Run now の後に、本番の時刻の1回を無人で通してから完了にする | Accepted |
 | [0023](0023-measure-shared-checkout-settings-before-recommending.md) | 共有の checkout の設定を変える案は、効く範囲を書き、使い捨ての場で測ってから推奨する | Accepted |
 | [0024](0024-copy-counts-and-ids-from-command-output.md) | ブリーフと PR の説明に書く数と id は、コマンドやツールの結果から写す | Accepted |
+| [0025](0025-check-real-data-reaches-the-paths-before-trying.md) | 実データで使ってみる前に、確かめたい道にデータが届くかを確かめる | Accepted |
