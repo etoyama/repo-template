@@ -130,6 +130,8 @@ flowchart LR
    利用者が触る Epic では、ゲートのレビューと直しの後、Epic PR を開く前に、**実データで使ってみる**
    （決定: [ADR-0016](adr/0016-try-with-real-data-before-epic-pr.md)）。
    利用者が実際に使う場所（リポジトリ、データ、環境）で、epic ブランチの成果物を使う。
+   試す前に、Epic で足した道にデータが届くかを確かめ、届かない道の扱いを人間に聞く
+   （決定: [ADR-0025](adr/0025-check-real-data-reaches-the-paths-before-trying.md)）。
    出た findings は、人間が「Epic で直す / issue にする」に仕分ける。Epic で直すものは PR を開く前に直す。
    利用者から見える変化がない Epic では省いてよい。省いたら、その理由を Story Timeline に1行書く。
    **AI アシスタントは Epic PR をマージしない**。人間がレビューしてマージする。
